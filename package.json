@@ -1,0 +1,27 @@
+{
+  "name": "authentication",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/b-dger/authentication.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/b-dger/authentication/issues"
+  },
+  "homepage": "https://github.com/b-dger/authentication#readme",
+  "dependencies": {
+    "@hapi/hapi": "^21.4.4",
+    "dotenv": "^17.2.3",
+    "hapi-auth-jwt2": "^11.0.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
